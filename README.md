@@ -5,6 +5,18 @@ architecture: a frozen Tier-1 core (slice, gate, apply, receipt — zero LLM
 logic) and a Tier-2 agent (hermes chat CLI with web tools) that proposes
 facts the gates then judge.
 
+## Install
+
+Requires Gramps 6.x, the `hermes` CLI on PATH (Nous Research Hermes Agent),
+and Python inside Gramps' venv (standard Gramps install works).
+
+    git clone https://github.com/tdw419/gramps-genealogy-harness.git
+    mkdir -p ~/.local/share/gramps/gramps60/plugins
+    cp -r gramps-genealogy-harness ~/.local/share/gramps/gramps60/plugins/GenealogyHarness
+
+Restart Gramps and add the "Genealogy Research Harness" gramplet to a
+sidebar (e.g. in the People view). Headless use needs no GUI at all.
+
 ## Use from the Gramps GUI
 
 1. Restart Gramps, then open a view that can host gramplets
